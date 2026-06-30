@@ -1,0 +1,8 @@
+{
+  "name": "My Parliament Creator",
+  "description": "Free interactive parliament chart generator. Support for 12 languages, multiple real-world & fictional hemicycle styles, coalitions, and high-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

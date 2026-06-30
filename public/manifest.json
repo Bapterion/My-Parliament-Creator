@@ -1,0 +1,21 @@
+{
+  "name": "Parliament Creator v8",
+  "short_name": "Parliament Creator",
+  "description": "Free interactive parliament chart generator and Flourish alternative. 6 styles, coalitions, and 4K export.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
